@@ -1,7 +1,9 @@
 langchain
 langchain-community
 langchain-experimental
+langchain-core
 fastapi
+uvicorn[standard]
 python-dotenv
 streamlit
 pydantic  
@@ -12,5 +14,6 @@ langchain_tavily
 langchain_openai
 langchain_groq
 langgraph
+pyyaml
 
 -e .
